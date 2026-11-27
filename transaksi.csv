@@ -1,1 +1,1 @@
-tanggal;jenis;kategori;keterangan;jumlah
+id,tanggal,customer,layanan,harga,kapster,metode,bayar,kembali
