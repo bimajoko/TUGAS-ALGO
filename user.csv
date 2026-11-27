@@ -1,3 +1,5 @@
-username;password;role;nama
-owner;owner123;owner;Owner Lavita
-kasir;kasir123;kasir;Kasir Lavita
+username,password,role,nama
+owner,owner123,owner,Owner Lavita
+kapster1,kapster123,kapster,Kapster 1
+kapster2,kapster123,kapster,Kapster 2
+bima,123456,customer,bima
