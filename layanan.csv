@@ -1,5 +1,4 @@
-nama_layanan;harga
-potong rambut;20000
-cukur jengot;12000
-hair wash;20000
-creambath;45000
+id,nama,harga
+1,Potong,20000
+2,Potong + Keramas,25000
+3,Semir Rambut,100000
